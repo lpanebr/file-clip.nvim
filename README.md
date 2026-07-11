@@ -4,11 +4,12 @@
 
 Attach arbitrary files to Neovim buffers.
 
-`file-clip.nvim` is inspired by
-[`img-clip.nvim`](https://github.com/HakonHarnes/img-clip.nvim), but handles any
-file type instead of being limited to images. It copies a source file into a
-project asset directory, creates missing directories, and inserts the appropriate
-Markdown or HTML link.
+`file-clip.nvim` complements
+[`img-clip.nvim`](https://github.com/HakonHarnes/img-clip.nvim). While
+`img-clip.nvim` provides a much richer, image-focused workflow, this plugin has
+the narrower goal of copying and linking arbitrary existing files. It copies a
+source file into a project asset directory, creates missing directories, and
+inserts the appropriate Markdown or HTML link.
 
 ## Features
 
