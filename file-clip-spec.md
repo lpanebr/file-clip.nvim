@@ -128,7 +128,7 @@ require("file-clip").setup({
     show_dir_path_in_prompt = false,
     overwrite = false,
     confirm_on_overwrite = true,
-    normalize_spaces = true,
+    normalize_spaces = false,
     template = "$FILE_PATH",
     insert_mode_after_paste = true,
     insert_template_after_cursor = true,
